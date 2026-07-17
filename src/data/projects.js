@@ -1,43 +1,55 @@
-import promanageImg from "../assets/projects/promanageImg.png";
-import soccerImg from "../assets/projects/soccerImg.png";
-import fintechImg from "../assets/projects/fintechImg.png";
+import cargo from "../assets/projects/cargo.png";
+import pharm from "../assets/projects/pharm.png";
+import RT from "../assets/projects/RT.png";
+import sysYX from "../assets/projects/sysYX.png";
 
 export const projects = [
   {
-    title: "ProManage Bot",
+    title: "Cargo Connect",
     description:
-      "Full-stack AI project management tool that connects to Jira, surfaces sprint insights via a Gemini-powered chat interface, and keeps API response times under 50ms.",
+      "Developed a web based application which has similar functionality to indrive and other similar application but Cargo-Connect connect driver of heavy Vehicle and the companies for delivering Load.",
     highlights: [
-      "Trained three ML models (Random Forest, Gradient Boosting, Isolation Forest) in a FastAPI microservice with a two-tier global/personal architecture that improves predictions per user over time.",
-      "Built a continuous learning loop that collects real Jira sprint outcomes after each sprint and automatically retrains the personal duration model.",
+      
     ],
-    tech: ["React", "Node.js", "FastAPI", "MongoDB", "Jira API", "Google Gemini", "scikit-learn"],
-    image: promanageImg,
-    liveUrl: "https://pro-manage-bot-frontend.vercel.app/", 
+    tech: ["React", "Node.js", "Express.js", "MongoDB", "Socket.io"],
+    image: cargo,
+    liveUrl: "https://cargo-connect-eight.vercel.app/", 
     githubUrl: "", // optional, leave blank to hide the button
   },
   {
-    title: "Educational Soccer",
+    title: "Pharmacy Software",
     description:
-      "Soccer club management platform with three user roles, Stripe subscription billing, and Cloudinary media uploads, deployed on a VPS.",
+      "Developed a pharmacy desktop based application to manage the sales of medicine and keep transparency of transaction.",
     highlights: [
-      "Integrated an OpenAI-powered chatbot that answers questions based on each student's profile and progress data.",
+      
     ],
-    tech: ["MERN Stack", "Stripe", "OpenAI API", "Cloudinary"],
-    image: soccerImg,
-    liveUrl: "https://sesiontactica.com/", 
+    tech: ["MERN Stack", "SQLlite", "Express.js", "React", "Node.js", "Electron"],
+    image: pharm,
+    liveUrl: "", 
+    githubUrl: "https://github.com/asadalimcj/PharmacyStore",
+  },
+  {
+    title: "RT-Insurance",
+    description:
+      "Developed a Insurance website mostly cantaing front end and admin was capable of posting blogs and used cloudinary to upload images.",
+    highlights: [
+      
+    ],
+    tech: ["React", "Node.js", "Express", "MongoDB", "Cloudinary"],
+    image: RT,
+    liveUrl: "", 
     githubUrl: "",
   },
   {
-    title: "Financial Storytelling Platform",
+    title: "System-YX",
     description:
-      "Interactive stock analysis tool with drag-to-zoom charts, multi-stock comparison, and global event overlays for contextual market insights.",
+      "SYSTEMYX™ is an advanced AI-powered tool designed to identify systemic behavioral and environmental risk factors among youth and families. By aggregating and analyzing survey responses with validated proprietary sources, SYSTEMYX™ is a dashboard that generates individualized Vulnerability Reports that help professionals make data-driven decisions.",
     highlights: [
-      "Added a \"Save View\" feature for bookmarking chart layouts; deployed on a VPS.",
+      
     ],
-    tech: ["React", "Node.js", "Recharts", "MongoDB"],
-    image: fintechImg,
-    liveUrl: "https://chartlyst.com/", 
+    tech: ["Nodejs", "Express", "MongoDB", "React", "chart.js", "JWT", "REST APIs"],
+    image: sysYX,
+    liveUrl: "https://systemyx-frontend.vercel.app/", 
     githubUrl: "",
   },
 

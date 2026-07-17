@@ -21,7 +21,7 @@ export default function Navbar() {
                     IM<span className="text-gold">.</span>
                 </a> */}
                 <a href="#" className="font-display text-xl font-semibold tracking-wide text-text">
-                    IrtazaManzoor<span className="text-accent">.</span>dev
+                    Asad Ali<span className="text-accent">.</span>dev
                 </a>
 
                 <div className="hidden md:flex gap-8  text-sm">
